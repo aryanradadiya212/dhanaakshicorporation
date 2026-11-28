@@ -1,0 +1,100 @@
+DHANAAKSHI CORPORATION — FULL WEBSITE + ADMIN
+
+આ GitHub repositoryના rootમાં public website અને editable Adminનો સંપૂર્ણ Node.js source છે.
+ફક્ત public pages હોસ્ટ કરવા public_html ફોલ્ડરની અંદરની files અપલોડ કરો.
+સંપૂર્ણ Admin માટે નીચેની રીત અનુસરો.
+
+1. HOSTINGERમાં NODE.JS WEB APP પસંદ કરો
+Websites → Create site / Add website → Node.js Web App → Upload your files.
+GitHub repository connect કરો અને Root directory તરીકે . (repository root) રાખો.
+અથવા rootમાં આવેલી source filesનું ZIP અપલોડ કરો; Full_Project subfolder પસંદ કરવાનો નથી.
+Framework: Express
+Node.js: 24.x (22.15 અથવા તે પછીનું Node.js 22 પણ ચાલે છે)
+Install command: npm ci
+Build command: npm run build
+Start command: npm start
+Entry file: server.js
+PORT hosting પોતે આપશે; તેને જાતે બદલવાની જરૂર નથી.
+
+2. SUPABASE DATABASE તૈયાર કરો
+તમારો હાલનો Supabase પ્રોજેક્ટ વાપરી શકો છો.
+Supabase SQL Editorમાં આ packageની supabase/setup.sql ફાઇલનું આખું SQL ચલાવો.
+તે dc_hostinger_cms નામનો અલગ private schema બનાવે છે.
+પહેલાની Vercel અથવા ChatGPT Sites સાઇટનો data overwrite થતો નથી.
+સ્ક્રિપ્ટ ફરી ચલાવવાથી પહેલેથી સેવ થયેલો content delete થતો નથી.
+
+3. UPLOAD STORAGE બનાવો
+Supabase → Storage → New bucket
+Name: dhanaakshi-hostinger-media
+Public bucket: OFF
+બકેટ private જ રાખો.
+
+4. ADMIN ACCOUNT
+Supabase → Authentication → Usersમાં તમારું admin account બનાવો.
+તેનું email confirmed હોવું જોઈએ.
+આ જ email CMS_OWNER_EMAILમાં મૂકો.
+Adminમાં owner તરીકે આ accountથી sign in થશે.
+અન્ય accounts માટે પહેલાં Supabaseમાં account બનાવો, પછી Admin → Usersમાં Editor/Publisher role આપો.
+આ packageમાં કોઈ preset admin password નથી.
+
+5. HOSTINGER ENVIRONMENT SETTINGS
+આ values તમારા accountsમાંથી ભરો:
+
+NODE_ENV=production
+SITE_URL=https://તમારો-વાસ્તવિક-domain
+SUPABASE_URL=તમારા Supabase પ્રોજેક્ટનું URL
+SUPABASE_PUBLISHABLE_KEY=તમારી publishable key
+SUPABASE_SECRET_KEY=તમારી server-only secret key
+POSTGRES_URL=Supabase Connectમાંથી Transaction poolerની connection URI
+CMS_OWNER_EMAIL=તમારા confirmed admin accountનું email
+SUPABASE_STORAGE_BUCKET=dhanaakshi-hostinger-media
+
+SITE_URLમાં https:// સાથેનો સાચો domain મૂકો; છેલ્લે /path ન મૂકો.
+ડોમેન બદલાય તો આ setting પણ બદલીને app restart/redeploy કરો.
+Database passwordમાં special characters હોય તો POSTGRES_PASSWORDમાં raw password અલગ મૂકી શકો છો.
+GOOGLE_MAPS_API_KEY optional છે. ખાલી રાખશો તો હાજર free map fallback ચાલશે.
+
+.env.exampleમાં sample format છે; તેમાં સાચી private keys મૂકેલી નથી.
+Hostingerમાં values Environment variablesમાં જ મૂકો.
+ફક્ત તમારા કમ્પ્યુટર પર local ચલાવવું હોય ત્યારે .env.exampleની નકલ .env.local તરીકે બનાવી values ભરો.
+
+6. DEPLOY પછી
+Public website: https://તમારો-domain/
+Admin: https://તમારો-domain/admin
+Footer edit: Admin → Footer
+Phone number 1 અને Phone number 2 અલગ fieldsમાં ભરો.
+Save draft → Preview → Publish.
+
+7. હાલના ADMINમાં સેવ થયેલો DATA ખસેડવો હોય તો
+Code files અને hosted database અલગ હોય છે.
+આ packageમાં project sourceનું મૂળ content, બધા 33 projects, 6 services અને bundled assets છે.
+હાલના hosted Adminના unpublished edits, અલગથી અપલોડ કરેલા logos/photos/PDFs અને જૂના audit/release records આપમેળે આ ZIPમાં export થયા નથી.
+
+હાલની સાઇટમાં:
+Admin → Backup & restore → Download JSON backup.
+Media Libraryમાંથી અલગથી અપલોડ કરેલી જરૂરી files પણ download કરો.
+મૂળ Media Library file ID અથવા તેની link પણ સાચવી રાખો.
+
+નવી Hostinger સાઇટમાં:
+પહેલાં Media Library → Import a file from the previous Admin દ્વારા દરેક file તેની મૂળ ID સાથે upload કરો.
+પછી Backup & restoreમાં JSON backup restore કરો.
+નવીનતમ contentનો Preview જુઓ, પછી Publish કરો.
+મૂળ ID સાથે media પહેલાં upload કરવાથી backupની image/PDF references જળવાય છે.
+
+8. LOCAL CHECK
+npm ci
+npm run build
+npm test
+npm run check:setup
+npm start
+
+http://localhost:3000 ખોલો.
+Supabase settings વગર public websiteનું મૂળ content ખુલશે; Admin setupનું સૂચન બતાવશે.
+
+વેબસાઇટના બધા local files public/assetsમાં છે.
+ફોટા/PDF uploads databaseથી અલગ private bucketમાં રહે છે.
+Redeploy દરમિયાન database અને uploaded files hostingના temporary local disk પર આધાર રાખતાં નથી.
+
+Hostinger references (28 November 2026):
+https://www.hostinger.com/support/how-to-deploy-a-nodejs-website-in-hostinger/
+https://www.hostinger.com/support/how-to-select-the-node-js-version-for-your-application/

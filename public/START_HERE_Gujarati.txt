@@ -1,0 +1,6 @@
+DHANAAKSHI CORPORATION — WEBSITE
+
+આ repositoryમાં visitor website અને editable Admin CMS બંને સામેલ છે.
+પૂર્ણ setup માટે repository rootમાં README.md અને START_HERE_GUJARATI.txt જુઓ.
+Static hosting માટે public_html ફોલ્ડરની અંદરની files અપલોડ કરો.
+Node.js hosting માટે repository root પસંદ કરો; Admin /admin પર ખુલશે.

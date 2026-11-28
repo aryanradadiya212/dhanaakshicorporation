@@ -1,0 +1,11 @@
+Project: Dhanaakshi Corporation
+Source project ID: appgprj_6ad4a09bc2408191b9e74007ecfd1838
+Original Sites source commit: a4e137241b95fa40e2d0b9ea2e1b1a6ffa4fab5a
+Export prepared: 28 November 2026
+
+This is a portable Node.js/Express edition of the current website source.
+It includes the Footer editor, two independent contact numbers, responsive pages, client directory, draft/preview/publish workflow, roles, media management and content backups.
+ChatGPT-managed access and Cloudflare D1/R2 bindings have been replaced with portable Supabase password sign-in, PostgreSQL and private Storage adapters.
+Existing Vercel records are kept separate by the dc_hostinger_cms database schema.
+No hosted secrets, session cookies, repository access credentials or real admin passwords are included.
+The bundled public content comes from the original source data, not a full export of the live CMS database.

@@ -1,0 +1,805 @@
+{
+  "company": {
+    "name": "Dhanaakshi Corporation",
+    "tagline": "Quality you can build on.",
+    "identity": "Government Approved Civil Contractor",
+    "phone": "+91 95108 34029",
+    "tel": "+919510834029",
+    "whatsapp": "919510834029",
+    "email": "dhanaakshicorporation@gmail.com",
+    "contact": "Rajani N. Radadiya",
+    "address": "180, Times Trade Center, Puna Canal Road, Parvat Patiya, Surat – 395011, Gujarat, India.",
+    "experience": 9,
+    "brochure": "assets/Dhanaakshi_Company_Profile.pdf",
+    "regions": [
+      "Surat",
+      "Bharuch",
+      "Vadodara",
+      "Navsari",
+      "Dahod",
+      "Valsad",
+      "Ankleshwar",
+      "Rajkot"
+    ]
+  },
+  "services": [
+    {
+      "id": "substations",
+      "name": "Substation Civil Works",
+      "short": "Substations",
+      "number": "01",
+      "intro": "Civil infrastructure for high-voltage substations, built to approved drawings and utility specifications.",
+      "scope": [
+        "Equipment and structure foundations",
+        "Control room buildings and extensions",
+        "Transformer bays and line feeder bays",
+        "Fire protection walls and oil sumps",
+        "Renovation, maintenance and associated civil works"
+      ],
+      "text": "Our particular strength is civil construction for 66KV substations and associated bay works. We execute foundations, control rooms, transformer bays and line bays, bringing together planning, reinforcement, formwork, concreting and allied site development.",
+      "icon": "power"
+    },
+    {
+      "id": "bridges",
+      "name": "Minor Bridges & Culverts",
+      "short": "Bridges & Culverts",
+      "number": "02",
+      "intro": "Minor bridges and culverts designed for flow, structural strength and lasting service.",
+      "scope": [
+        "Minor bridge construction",
+        "Box culverts and drainage structures",
+        "Reinforcement, shuttering and concreting",
+        "Approach and associated civil works",
+        "Execution to approved drawings and specifications"
+      ],
+      "text": "We undertake minor bridges and culverts for public infrastructure, with attention to structural execution, site conditions and the sequence of construction. Our work includes the minor bridge on Karavel Approach Road in Ankleshwar.",
+      "icon": "bridge"
+    },
+    {
+      "id": "roads",
+      "name": "RCC Roads",
+      "short": "RCC Roads",
+      "number": "03",
+      "intro": "Reinforced concrete roads and associated development for durable, all-weather access.",
+      "scope": [
+        "Reinforced concrete road construction",
+        "Road and access development",
+        "Reinforcement and concrete execution",
+        "Associated drainage works",
+        "Finishing and related site development"
+      ],
+      "text": "We deliver reinforced concrete roads as part of civil and infrastructure packages. From preparation through concrete placement and finishing, we focus on specification, workmanship and practical site coordination.",
+      "icon": "road"
+    },
+    {
+      "id": "buildings",
+      "name": "Buildings & Quarters",
+      "short": "Buildings & Quarters",
+      "number": "04",
+      "intro": "Public, industrial and railway buildings, backed by an experienced construction team.",
+      "scope": [
+        "Public buildings and school upgradation",
+        "Staff quarters and allied development",
+        "Industrial building construction",
+        "Control room construction and extensions",
+        "Renovation, repairs and associated works"
+      ],
+      "text": "Our building portfolio includes railway staff quarters, public school upgradation, industrial construction and substation control rooms. We combine civil execution with the allied development required by each work package.",
+      "icon": "building"
+    },
+    {
+      "id": "trenches",
+      "name": "Cable Trenches",
+      "short": "Cable Trenches",
+      "number": "05",
+      "intro": "Single-tier to multi-tier power cable trenches, built to the required alignment, depth and specification.",
+      "scope": [
+        "Power cable trench construction",
+        "Single-tier and multi-tier arrangements",
+        "Cable tray and fabrication works",
+        "Sand filling and earth removal",
+        "Associated civil and site clearance works"
+      ],
+      "text": "We construct power cable trenches to GETCO-approved drawings and project requirements. Our portfolio includes utility and private-sector cable connectivity works, including a four-tier trench connecting Gujarat Hira Bourse and 220KV Ichhapore Substation.",
+      "icon": "trench"
+    },
+    {
+      "id": "railway",
+      "name": "Railway & Tower Works",
+      "short": "Railway & Tower Works",
+      "number": "06",
+      "intro": "Railway civil infrastructure and transmission tower protection works.",
+      "scope": [
+        "Railway civil and allied infrastructure",
+        "Staff quarters and associated services",
+        "Gate lodges and level crossing works",
+        "Roads, drainage and water harvesting",
+        "Tower revetment and protection works"
+      ],
+      "text": "Our railway work includes gate lodges, level crossing improvements, staff quarters and allied infrastructure. We also undertake transmission tower revetment and protection works as part of our civil construction capability.",
+      "icon": "rail"
+    }
+  ],
+  "projects": [
+    {
+      "id": "delad-bays",
+      "number": 1,
+      "title": "66KV Delad Line & Transformer Bays",
+      "location": "Delad, Surat",
+      "client": "GETCO",
+      "year": "2016",
+      "status": "Completed",
+      "service": "substations",
+      "locationKeys": [
+        "delad"
+      ],
+      "scope": "Line bay and transformer bay work at 66KV Delad Substation.",
+      "url": "project-delad-bays.html"
+    },
+    {
+      "id": "bharuch-foundations",
+      "number": 2,
+      "title": "Substation Foundations & Allied Civil Works",
+      "location": "Bharuch TR Circle",
+      "client": "GETCO",
+      "year": "2018",
+      "status": "Completed",
+      "service": "substations",
+      "locationKeys": [
+        "bharuch-region"
+      ],
+      "scope": "Construction of structure and equipment foundations, fire protection wall, oil sump and miscellaneous civil works at various substations under Bharuch TR Circle, R&M Plan 2018–19.",
+      "url": "project-bharuch-foundations.html"
+    },
+    {
+      "id": "vagra-control-room",
+      "number": 3,
+      "title": "66KV Vagra Control Room Extension",
+      "location": "Vagra, Bharuch",
+      "client": "GETCO",
+      "year": "2019",
+      "status": "Completed",
+      "service": "buildings",
+      "locationKeys": [
+        "vagra"
+      ],
+      "scope": "Control room extension work at 66KV Vagra Substation under Bharuch TR Circle.",
+      "url": "project-vagra-control-room.html"
+    },
+    {
+      "id": "railway-level-crossings",
+      "number": 4,
+      "title": "Railway Gate Lodges & Level Crossings",
+      "location": "ADEN/E/JAM jurisdiction",
+      "client": "Indian Railways",
+      "year": "2020",
+      "status": "Completed",
+      "service": "railway",
+      "locationKeys": [
+        "jamnagar-region"
+      ],
+      "scope": "Construction of a gate lodge, road, lifting barrier and miscellaneous works at unmanned level crossings under the jurisdiction of ADEN/E/JAM.",
+      "url": "project-railway-level-crossings.html"
+    },
+    {
+      "id": "railway-staff-quarters",
+      "number": 5,
+      "title": "Railway Staff Quarters & Allied Works",
+      "location": "Rajkot–Sika–Okha / WAKR–MALB",
+      "client": "Indian Railways",
+      "year": "2022",
+      "status": "Completed",
+      "service": "buildings",
+      "locationKeys": [
+        "railway-saurashtra"
+      ],
+      "scope": "Construction of 45 single/double-storey staff quarters in Gr.225 Rajkot–Sika–Okha Section and 18 quarters in Gr.226 WAKR–MALB Section, including internal electrical wiring, road, drainage, water harvesting and allied work for Railway Electrification, Ahmedabad.",
+      "url": "project-railway-staff-quarters.html"
+    },
+    {
+      "id": "getco-cable-trench-2022",
+      "number": 6,
+      "title": "Power Cable Trench & Tray Works",
+      "location": "GETCO work package",
+      "client": "Government sector",
+      "year": "2022",
+      "status": "Completed",
+      "service": "trenches",
+      "locationKeys": [],
+      "scope": "Construction of cable trench as per GETCO-approved drawings, including cable tray work, fabrication items, sand filling, removal of additional earth and site clearing.",
+      "url": "project-getco-cable-trench-2022.html"
+    },
+    {
+      "id": "panoli-industrial-building",
+      "number": 7,
+      "title": "Pharmaceutical Industrial Building",
+      "location": "Panoli, Ankleshwar",
+      "client": "7 Star Life Science",
+      "year": "2022",
+      "status": "Completed",
+      "service": "buildings",
+      "locationKeys": [
+        "panoli"
+      ],
+      "scope": "Construction of a G+3 pharmaceutical industrial building for 7 Star Life Science at Hari Giri Mill Compound, Panoli, Ankleshwar.",
+      "url": "project-panoli-industrial-building.html"
+    },
+    {
+      "id": "getco-cable-trench-2023",
+      "number": 8,
+      "title": "Cable Trench Construction",
+      "location": "GETCO work package",
+      "client": "Government sector",
+      "year": "2023",
+      "status": "Completed",
+      "service": "trenches",
+      "locationKeys": [],
+      "scope": "Construction of cable trench as per GETCO-approved drawing, reference CE(Project)/II/T/2/5391 dated 10 April 2019.",
+      "url": "project-getco-cable-trench-2023.html"
+    },
+    {
+      "id": "waghodia-feeder-bay",
+      "number": 9,
+      "title": "66KV Line Feeder Bay Foundations",
+      "location": "220KV Waghodia Substation",
+      "client": "Parul Arogya Seva Mandal",
+      "year": "2023",
+      "status": "Completed",
+      "service": "substations",
+      "locationKeys": [
+        "waghodia"
+      ],
+      "scope": "Construction of foundations as per GETCO-approved drawings for one 66KV line feeder bay for M/s Parul Arogya Seva Mandal at 220KV Waghodia GETCO Substation.",
+      "url": "project-waghodia-feeder-bay.html"
+    },
+    {
+      "id": "dfccil-power-trench",
+      "number": 10,
+      "title": "66KV Power Cable Trench for RoB Works",
+      "location": "Sarigam–Umargam, Valsad",
+      "client": "DFCCIL",
+      "year": "2023",
+      "status": "Completed",
+      "service": "trenches",
+      "locationKeys": [
+        "sarigam-umargam"
+      ],
+      "scope": "Construction of power cable trench for 66KV cables under shifting of the 66KV Sarigam–Umargam S/C line for a new railway overbridge at LC Gate 70, Ta. Umargam, Dist. Valsad.",
+      "url": "project-dfccil-power-trench.html"
+    },
+    {
+      "id": "asoj-compound-wall",
+      "number": 11,
+      "title": "400KV Asoj Compound Wall",
+      "location": "Asoj, Vadodara",
+      "client": "GETCO",
+      "year": "2024",
+      "status": "Completed",
+      "service": "buildings",
+      "locationKeys": [
+        "asoj"
+      ],
+      "scope": "Construction of a new compound wall at the damaged/collapsed compound wall at 400KV Asoj Substation under Jambuva TR Division.",
+      "url": "project-asoj-compound-wall.html"
+    },
+    {
+      "id": "manekpor-feeder-bay",
+      "number": 12,
+      "title": "66KV Manekpor Line Feeder Bay",
+      "location": "Manekpor Substation",
+      "client": "GETCO",
+      "year": "2025",
+      "status": "Completed",
+      "service": "substations",
+      "locationKeys": [
+        "manekpor"
+      ],
+      "scope": "Civil work of a 66KV line feeder bay at GETCO 66KV Manekpor Substation.",
+      "url": "project-manekpor-feeder-bay.html"
+    },
+    {
+      "id": "asoj-quarters",
+      "number": 13,
+      "title": "400KV Asoj Quarters Civil Works",
+      "location": "Asoj, Waghodia, Vadodara",
+      "client": "GETCO",
+      "year": "2025",
+      "status": "Completed",
+      "service": "buildings",
+      "locationKeys": [
+        "asoj"
+      ],
+      "scope": "Construction of septic tank, soak pit and miscellaneous civil work for Asoj Quarters at 400KV Asoj Substation under Jambuva TR Circle.",
+      "url": "project-asoj-quarters.html"
+    },
+    {
+      "id": "bodeli-arc-2024",
+      "number": 14,
+      "title": "Bodeli Division ARC Civil Works",
+      "location": "Bodeli TR Division",
+      "client": "GETCO",
+      "year": "2025",
+      "status": "Completed",
+      "service": "substations",
+      "locationKeys": [
+        "bodeli-region"
+      ],
+      "scope": "Various foundations and miscellaneous civil work under the R&M Plan for Bodeli TR Division on ARC basis for 2024–25, under Jambuva TR Circle.",
+      "url": "project-bodeli-arc-2024.html"
+    },
+    {
+      "id": "radiant-polyester",
+      "number": 15,
+      "title": "66KV Radiant Polyester Substation",
+      "location": "Navsari TR Circle",
+      "client": "GETCO",
+      "year": "2025",
+      "status": "Completed",
+      "service": "substations",
+      "locationKeys": [
+        "radiant-polyester"
+      ],
+      "scope": "Civil work of the control room building with electrification, transformer bay and line bay at 66KV Radiant Polyester Substation under Navsari TR Circle.",
+      "url": "project-radiant-polyester.html"
+    },
+    {
+      "id": "udhna-sachin-foundations",
+      "number": 16,
+      "title": "Bird Safety Net Structure Foundations",
+      "location": "Udhna & Sachin, Surat",
+      "client": "GETCO",
+      "year": "2025",
+      "status": "Completed",
+      "service": "substations",
+      "locationKeys": [
+        "udhna",
+        "sachin"
+      ],
+      "scope": "Civil work of bird safety net structure foundations at Udhna 66KV and Sachin 66KV substations under Navsari TR Circle.",
+      "url": "project-udhna-sachin-foundations.html"
+    },
+    {
+      "id": "rupakheda-feeder-bays",
+      "number": 17,
+      "title": "132KV Dahod–TSS Feeder Bays",
+      "location": "220KV Rupakheda Substation",
+      "client": "GETCO · Dahod AM Division",
+      "year": "2025",
+      "status": "Completed",
+      "service": "substations",
+      "locationKeys": [
+        "rupakheda"
+      ],
+      "scope": "Civil work for the 132KV Dahod–TSS feeder bays at 220KV Rupakheda Substation for Dahod AM Division, under Jambuva TR Circle.",
+      "url": "project-rupakheda-feeder-bays.html"
+    },
+    {
+      "id": "vadoli-delad-extension",
+      "number": 18,
+      "title": "Vadoli & Delad Control Room Extensions",
+      "location": "Vadoli & Delad Substations",
+      "client": "GETCO",
+      "year": "2025",
+      "status": "Completed",
+      "service": "buildings",
+      "locationKeys": [
+        "vadoli",
+        "delad"
+      ],
+      "scope": "Extension of control room buildings with electrification, cable trench, water sump, borewell, painting and repairs at 66KV Vadoli and 66KV Delad substations, under Kim TR Division and Bharuch TR Circle.",
+      "url": "project-vadoli-delad-extension.html"
+    },
+    {
+      "id": "santrampur-renovation",
+      "number": 19,
+      "title": "66KV Santrampur Control Room Renovation",
+      "location": "Santrampur Substation",
+      "client": "GETCO",
+      "year": "2025",
+      "status": "Completed",
+      "service": "buildings",
+      "locationKeys": [
+        "santrampur"
+      ],
+      "scope": "Balance renovation and repair work of the old control room building at 66KV Santrampur Substation under Dahod TR Division, Jambuva TR Circle.",
+      "url": "project-santrampur-renovation.html"
+    },
+    {
+      "id": "tower-revetment",
+      "number": 20,
+      "title": "Transmission Tower Revetment Works",
+      "location": "Godhra–Chandrapura line",
+      "client": "GETCO",
+      "year": "2026",
+      "status": "Completed",
+      "service": "railway",
+      "locationKeys": [
+        "godhra-chandrapura"
+      ],
+      "scope": "Revetment work for Tower Location 21 of the 220KV Godhra–Chandrapura line and Tower Location 30 of the 66KV Chandrapura–Khakhariya–Ankaliya line.",
+      "url": "project-tower-revetment.html"
+    },
+    {
+      "id": "sambheti-feeder-trench",
+      "number": 21,
+      "title": "66KV Sambheti TSS Feeder Bay & Trench",
+      "location": "Sambheti Substation",
+      "client": "GETCO",
+      "year": "2026",
+      "status": "Completed",
+      "service": "substations",
+      "locationKeys": [
+        "sambheti"
+      ],
+      "scope": "Civil work for a 66KV TSS feeder bay and cable trench at 66KV Sambheti Substation.",
+      "url": "project-sambheti-feeder-trench.html"
+    },
+    {
+      "id": "dahej-feeder-trench",
+      "number": 22,
+      "title": "66KV Dahej TSS Feeder Bay & Trench",
+      "location": "Dahej Substation",
+      "client": "GETCO",
+      "year": "2026",
+      "status": "Completed",
+      "service": "substations",
+      "locationKeys": [
+        "dahej"
+      ],
+      "scope": "Civil work for a 66KV TSS feeder bay and cable trench at 66KV Dahej Substation.",
+      "url": "project-dahej-feeder-trench.html"
+    },
+    {
+      "id": "ghb-compound-wall",
+      "number": 23,
+      "title": "Gujarat Housing Board Compound Wall",
+      "location": "Vadodara Circle",
+      "client": "Gujarat Housing Board",
+      "year": "2024",
+      "status": "Ongoing",
+      "service": "buildings",
+      "locationKeys": [
+        "vadodara-region"
+      ],
+      "scope": "Compound wall construction under Gujarat Housing Board, Vadodara Circle.",
+      "url": "project-ghb-compound-wall.html"
+    },
+    {
+      "id": "bodeli-arc-2025",
+      "number": 24,
+      "title": "Bodeli Division ARC Civil Works",
+      "location": "Bodeli TR Division",
+      "client": "GETCO",
+      "year": "2025",
+      "status": "Ongoing",
+      "service": "substations",
+      "locationKeys": [
+        "bodeli-region"
+      ],
+      "scope": "Various foundations and miscellaneous civil works under the R&M Plan for Bodeli TR Division on ARC basis for 2025–26, under Jambuva TR Circle.",
+      "url": "project-bodeli-arc-2025.html"
+    },
+    {
+      "id": "koyli-arc-2025",
+      "number": 25,
+      "title": "Koyli Division ARC Civil Works",
+      "location": "Koyli TR Division",
+      "client": "GETCO",
+      "year": "2025",
+      "status": "Ongoing",
+      "service": "substations",
+      "locationKeys": [
+        "koyli-region"
+      ],
+      "scope": "Various foundations and miscellaneous civil works under the R&M Plan for Koyli TR Division on ARC basis for 2025–26, under Jambuva TR Circle.",
+      "url": "project-koyli-arc-2025.html"
+    },
+    {
+      "id": "school-of-excellence",
+      "number": 26,
+      "title": "School of Excellence Upgradation",
+      "location": "Vadodara District",
+      "client": "Government sector",
+      "year": "2026",
+      "status": "Ongoing",
+      "service": "buildings",
+      "locationKeys": [
+        "vadodara-region"
+      ],
+      "scope": "Upgradation of three schools for the School of Excellence programme at various locations in Vadodara District.",
+      "url": "project-school-of-excellence.html"
+    },
+    {
+      "id": "karavel-minor-bridge",
+      "number": 27,
+      "title": "Karavel Approach Road Minor Bridge",
+      "location": "Ankleshwar, Bharuch",
+      "client": "R&B Department",
+      "year": "2026",
+      "status": "Ongoing",
+      "service": "bridges",
+      "locationKeys": [
+        "karavel"
+      ],
+      "scope": "Construction of a minor bridge at CH 0/8 to 0/9 on Karavel Approach Road, km 0/0 to 1/4, Ta. Ankleshwar, Dist. Bharuch.",
+      "url": "project-karavel-minor-bridge.html"
+    },
+    {
+      "id": "indian-peroxide",
+      "number": 28,
+      "title": "66KV Indian Peroxide TR & Line Bays",
+      "location": "Bharuch TR Circle",
+      "client": "Indian Peroxide Pvt. Ltd.",
+      "year": "2026",
+      "status": "Ongoing",
+      "service": "substations",
+      "locationKeys": [
+        "indian-peroxide"
+      ],
+      "scope": "66KV civil work of the transformer bay and line bay at Indian Peroxide Pvt. Ltd., under Bharuch TR Circle.",
+      "url": "project-indian-peroxide.html"
+    },
+    {
+      "id": "namalpur-control-room",
+      "number": 29,
+      "title": "66KV Namalpur Control Room Extension",
+      "location": "Namalpur, Bodeli Division",
+      "client": "GETCO",
+      "year": "2026",
+      "status": "Ongoing",
+      "service": "buildings",
+      "locationKeys": [
+        "namalpur"
+      ],
+      "scope": "Two-span extension, renovation, painting, miscellaneous civil works and electrification of the control room building at 66KV Namalpur Substation under Bodeli Division of Jambuva Circle.",
+      "url": "project-namalpur-control-room.html"
+    },
+    {
+      "id": "tundav-control-room",
+      "number": 30,
+      "title": "66KV Tundav Control Room Extension",
+      "location": "Tundav, Koyli Division",
+      "client": "GETCO",
+      "year": "2026",
+      "status": "Ongoing",
+      "service": "buildings",
+      "locationKeys": [
+        "tundav"
+      ],
+      "scope": "Two-span control room extension, renovation, maintenance, miscellaneous civil work and electrification at 66KV Tundav Substation under Koyli Division of Jambuva Circle.",
+      "url": "project-tundav-control-room.html"
+    },
+    {
+      "id": "eastern-enterprise",
+      "number": 31,
+      "title": "66KV Eastern Enterprise Substation",
+      "location": "Navsari TR Circle",
+      "client": "Eastern Enterprise",
+      "year": "2026",
+      "status": "Ongoing",
+      "service": "substations",
+      "locationKeys": [
+        "eastern-enterprise"
+      ],
+      "scope": "Civil work of the control room building with electrification, transformer bay and line bay at 66KV Eastern Enterprise Substation under Navsari TR Circle.",
+      "url": "project-eastern-enterprise.html"
+    },
+    {
+      "id": "supreme-green-diamond",
+      "number": 32,
+      "title": "66KV Supreme Green Diamond Bay Works",
+      "location": "Under 220KV Ichhapore",
+      "client": "Supreme Green Diamond",
+      "year": "2026",
+      "status": "Ongoing",
+      "service": "substations",
+      "locationKeys": [
+        "supreme-green-diamond"
+      ],
+      "scope": "Civil work of the transformer bay and line bay at 66KV Supreme Green Diamond Substation under 220KV Ichhapore.",
+      "url": "project-supreme-green-diamond.html"
+    },
+    {
+      "id": "ichhapore-four-tier-trench",
+      "number": 33,
+      "title": "Four-Tier Power Cable Trench",
+      "location": "Gujarat Hira Bourse – Ichhapore",
+      "client": "Private sector",
+      "year": "2026",
+      "status": "Ongoing",
+      "service": "trenches",
+      "locationKeys": [
+        "ichhapore"
+      ],
+      "scope": "Construction of a four-tier cable trench for power cable connectivity between Gujarat Hira Bourse and 220KV Ichhapore Substation.",
+      "url": "project-ichhapore-four-tier-trench.html"
+    }
+  ],
+  "team": [
+    {
+      "name": "Rajani N. Radadiya",
+      "role": "Director",
+      "group": "Leadership",
+      "experience": "Over 15 years",
+      "initials": "RR"
+    },
+    {
+      "name": "Aryan K. Radadiya",
+      "role": "Project Engineer",
+      "group": "Leadership",
+      "experience": "Over 2 years",
+      "initials": "AR"
+    },
+    {
+      "name": "Kevin R. Gajera",
+      "role": "B.E. Civil · Site Engineer",
+      "group": "Engineering",
+      "experience": "7+ years",
+      "initials": "KG"
+    },
+    {
+      "name": "Pratik P. Kalsariya",
+      "role": "B.E. Civil · Site Engineer",
+      "group": "Engineering",
+      "experience": "7+ years",
+      "initials": "PK"
+    },
+    {
+      "name": "Ronak B. Vaghani",
+      "role": "B.E. Civil · Site Engineer",
+      "group": "Engineering",
+      "experience": "7+ years",
+      "initials": "RV"
+    },
+    {
+      "name": "Chirag M. Thummar",
+      "role": "B.E. Civil · Site Engineer",
+      "group": "Engineering",
+      "experience": "5+ years",
+      "initials": "CT"
+    },
+    {
+      "name": "Kanubhai N. Radadiya",
+      "role": "Site Supervisor",
+      "group": "Site Supervision",
+      "experience": "7+ years",
+      "initials": "KR"
+    },
+    {
+      "name": "Rajan A. Gajera",
+      "role": "Site Supervisor",
+      "group": "Site Supervision",
+      "experience": "11+ years",
+      "initials": "RG"
+    },
+    {
+      "name": "Kuldeep G. Mandani",
+      "role": "Site Supervisor",
+      "group": "Site Supervision",
+      "experience": "7+ years",
+      "initials": "KM"
+    },
+    {
+      "name": "Bharat C. Shelar",
+      "role": "Site Supervisor",
+      "group": "Site Supervision",
+      "experience": "6+ years",
+      "initials": "BS"
+    },
+    {
+      "name": "Dhaval G. Soni",
+      "role": "Site Supervisor",
+      "group": "Site Supervision",
+      "experience": "5+ years",
+      "initials": "DS"
+    },
+    {
+      "name": "Mukeshbhai D. Savaj",
+      "role": "Site Supervisor",
+      "group": "Site Supervision",
+      "experience": "2+ years",
+      "initials": "MS"
+    },
+    {
+      "name": "Dhruvik B. Khunt",
+      "role": "Site Supervisor",
+      "group": "Site Supervision",
+      "experience": "2+ years",
+      "initials": "DK"
+    },
+    {
+      "name": "Dayalbhai M. Gundraniya",
+      "role": "Site Supervisor",
+      "group": "Site Supervision",
+      "experience": "2+ years",
+      "initials": "DG"
+    },
+    {
+      "name": "Meet S. Savaliya",
+      "role": "Site Supervisor",
+      "group": "Site Supervision",
+      "experience": "1+ year",
+      "initials": "MS"
+    }
+  ],
+  "machinery": [
+    {
+      "name": "Concrete Mixture Machine",
+      "quantity": 4
+    },
+    {
+      "name": "Vibrator",
+      "quantity": 6
+    },
+    {
+      "name": "Jack (Teka)",
+      "quantity": 100
+    },
+    {
+      "name": "Span Centering",
+      "quantity": 20
+    },
+    {
+      "name": "Wooden Props (Teka)",
+      "quantity": 1000
+    },
+    {
+      "name": "Wooden Wedges (Chavi)",
+      "quantity": 250
+    },
+    {
+      "name": "Ply Firma 2.5m × 600mm",
+      "quantity": 100
+    },
+    {
+      "name": "Ply Firma 2.5m × 450mm",
+      "quantity": 30
+    },
+    {
+      "name": "Ply Firma 2.5m × 300mm",
+      "quantity": 30
+    },
+    {
+      "name": "M.S. Plate for Shuttering",
+      "quantity": 500
+    },
+    {
+      "name": "Breaker",
+      "quantity": 2
+    },
+    {
+      "name": "D.G. Set (Generator)",
+      "quantity": 1
+    },
+    {
+      "name": "Material Shifting Lari",
+      "quantity": 15
+    },
+    {
+      "name": "Sinknja (Bhida)",
+      "quantity": 250
+    },
+    {
+      "name": "De-watering Pump",
+      "quantity": 1
+    }
+  ],
+  "featured": [
+    "karavel-minor-bridge",
+    "radiant-polyester",
+    "ichhapore-four-tier-trench",
+    "school-of-excellence",
+    "railway-staff-quarters",
+    "rupakheda-feeder-bays"
+  ],
+  "map": {
+    "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "attribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">OpenStreetMap</a> contributors",
+    "defaultCenter": [
+      22.2,
+      72.9
+    ],
+    "defaultZoom": 7
+  },
+  "contentSource": "Supplied Dhanaakshi Corporation company profile"
+}

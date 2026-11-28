@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e3852">
+<title>Website Admin | Dhanaakshi Corporation</title>
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/vendor/leaflet.css">
+<link rel="stylesheet" href="/admin/assets/admin.css">
+<script defer src="/assets/vendor/leaflet.js"></script>
+<script defer src="/admin/assets/admin.js"></script>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to content</a>
+<div class="workspace">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#dashboard"><img src="/assets/logo-white.png" alt="Dhanaakshi Corporation"></a>
+    <div class="workspace-label"><span></span> Website administration</div>
+    <nav id="admin-nav" aria-label="Admin sections"></nav>
+    <div class="sidebar-account" id="account"></div>
+  </aside>
+  <div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
+  <div class="main-shell">
+    <header class="topbar">
+      <button id="sidebar-toggle" class="icon-button" type="button" aria-label="Open admin navigation" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <div class="breadcrumbs"><span>Website Admin</span><b aria-hidden="true">/</b><strong id="crumb">Dashboard</strong></div>
+      <a class="btn ghost small" href="/" target="_blank" rel="noopener">View website <span aria-hidden="true">↗</span></a>
+    </header>
+    <div id="workflow" class="workflow" hidden></div>
+    <main id="main-content" tabindex="-1" aria-busy="true"><div class="loading-panel"><span></span> Loading your workspace…</div></main>
+  </div>
+</div>
+<div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+<dialog id="confirm-dialog" aria-labelledby="dialog-title"><form id="dialog-form" method="dialog"><h2 id="dialog-title"></h2><p id="dialog-copy"></p><div id="dialog-extra"></div><div class="dialog-actions"><button class="btn secondary" value="cancel">Cancel</button><button class="btn primary" id="dialog-confirm" value="confirm">Continue</button></div></form></dialog>
+<noscript><p class="noscript">Enable JavaScript to manage website content.</p></noscript>
+</body>
+</html>

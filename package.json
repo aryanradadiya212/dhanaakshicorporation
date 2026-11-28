@@ -1,0 +1,27 @@
+{
+  "name": "dhanaakshi-corporation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env.local server.js",
+    "dev": "node --env-file-if-exists=.env.local server/dev.js",
+    "build": "node scripts/check-package.mjs",
+    "test": "node --test --test-concurrency=1 tests/*.test.js",
+    "check:setup": "node --env-file-if-exists=.env.local scripts/check-setup.mjs",
+    "export:static": "node --env-file-if-exists=.env.local scripts/export-static.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.119.0",
+    "express": "5.3.0",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.5.16",
+    "@vercel/nft": "1.11.1"
+  },
+  "engines": {
+    "node": ">=22.15 <25"
+  },
+  "version": "1.0.0",
+  "main": "server.js"
+}

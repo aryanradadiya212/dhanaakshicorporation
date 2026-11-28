@@ -1,0 +1,5 @@
+Dhanaakshi Corporation — public website snapshot
+Generated from the project source content, including 33 projects and 6 services.
+Upload the contents of this directory to your domain public_html.
+The editable Admin requires the Node.js application at the repository root.
+Saved changes and uploaded media in the existing hosted Admin are runtime data. Export its JSON backup and download its files to migrate those changes; see the main setup guide.
